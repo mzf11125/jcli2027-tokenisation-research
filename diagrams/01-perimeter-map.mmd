@@ -1,0 +1,30 @@
+flowchart LR
+  AKT["Token aset atau komoditas"] --> SCF
+  AKT --> AKD
+  AKT --> BMKS
+  AKT --> BAP
+  AKT --> DSN
+
+  subgraph OJK["OJK"]
+    SCF["Sukuk SCF, POJK 17/2025"]
+    AKD["Aset keuangan digital, POJK 27/2024 jo 23/2025"]
+    RPOJK["RPOJK penawaran aset ditokenisasi, belum final"]
+    BMKS["BMKS, POJK 15 dan 16/2026, 1 Jan 2027"]
+    SCF --> AKD
+    AKD -.->|"status bergerak"| RPOJK
+    BMKS -.->|"dua fungsi, satu otoritas"| AKD
+  end
+
+  subgraph BI["Bank Indonesia"]
+    SPB["Sistem pembayaran dan nilai rupiah"]
+    RD["Rupiah Digital, hanya diterbitkan BI"]
+    SPB --> RD
+  end
+
+  subgraph OTHER["Otoritas lain"]
+    BAP["Bappebti, PBK, SRG, pasar lelang"]
+    DSN["DSN-MUI dan DPS, kesesuaian syariah"]
+  end
+
+  SCF -->|"subscribe dengan stablecoin"| SPB
+  AKD -->|"pilihan aset penyelesaian"| SPB

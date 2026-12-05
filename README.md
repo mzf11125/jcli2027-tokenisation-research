@@ -12,7 +12,13 @@ It contains no production code, no smart contracts, no credentials, no internal 
 
 - `01-explorasi-topik-3.md`: the full exploration memo, anonymised for public release.
 - `02-daftar-sumber.md`: the source list cited by the memo.
+- `03-diagrams.md`: seven Mermaid diagrams with captions. Source files live in `diagrams/`.
+- `04-open-references.md`: original notes on open references, including US SEC material, public tokenisation platforms, and other central banks.
+- `05-research-map.md`: research questions mapped to evidence, verification gaps, and paper sections.
+- `06-glossary.md`: working definitions for non specialist readers.
 - `LICENSE`: CC0 1.0 Universal dedication for the original notes in this repository.
+
+Public comparators in `04-open-references.md` are independent, publicly documented projects. They are not affiliated with the anonymised case study in the memo.
 
 ## Anonymisation
 

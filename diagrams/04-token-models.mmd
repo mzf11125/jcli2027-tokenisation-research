@@ -1,0 +1,12 @@
+flowchart TD
+  ROOT["Tokenisasi aset nyata"] --> A
+  ROOT --> B
+  ROOT --> C
+  ROOT --> D
+
+  A["A Klaim atas komoditas fisik yang disimpan, misalnya emas"] --> AO["OJK, aset keuangan digital, kustodi dan validasi aset"]
+  B["B Unit dalam kontrak pengelolaan dana, misalnya SBN lewat KPD"] --> BO["OJK pasar modal, manajer investasi dan bank kustodian"]
+  C["C Klaim atas sukuk SCF"] --> CO["OJK, sifat nontradable dan kendaraan kampanye"]
+  D["D Token terkait bursa komoditas atau derivatif"] --> DO1["OJK, BMKS, mulai 1 Jan 2027"]
+  D --> DO2["Bappebti, PBK dan SRG"]
+  DO1 -.->|"batas belum dipetakan"| AO

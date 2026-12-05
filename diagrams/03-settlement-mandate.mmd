@@ -1,0 +1,15 @@
+flowchart TD
+  T["Token aset, perimeter OJK"] --> C{"Media penyelesaian"}
+  C --> S["Stablecoin"]
+  C --> D["Deposit token"]
+  C --> R["Uang bank sentral tertokenisasi"]
+
+  S --> M["Mandat BI, stabilitas sistem pembayaran dan nilai rupiah"]
+  D --> M
+  R --> M
+
+  S -.->|"alat transaksi, bukan alat pembayaran"| G["Celah hukum, kapan fungsi masuk sistem pembayaran?"]
+  G --> Q{"Siapa yang menilai?"}
+  Q --> BI["Bank Indonesia"]
+  Q --> OJK["OJK"]
+  Q --> K["Koordinasi BI dan OJK"]

@@ -1,0 +1,17 @@
+flowchart LR
+  subgraph OFF["Off-chain, penyedia data yang diandalkan"]
+    CORE["Core banking BPRS atau platform mitra"]
+    MID["Middleware API"]
+  end
+
+  subgraph ON["On-chain publik"]
+    ROOT["Anchor contract, Merkle root"]
+    GATE["Mint gate, hanya leaf terverifikasi"]
+    TOK["Suplai token"]
+  end
+
+  CORE --> MID --> ROOT --> GATE --> TOK
+
+  ROOT -.->|"membuktikan integritas setelah diposting"| V["Verifiabilitas"]
+  CORE -.->|"harus dinilai keberadaannya"| W["Validitas"]
+  V --- W

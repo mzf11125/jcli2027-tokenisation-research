@@ -1,0 +1,11 @@
+flowchart LR
+  GOV["Keputusan tata kelola, siapa trusted issuer dan topik klaim apa"] --> TIR["Trusted Issuers Registry"]
+  GOV --> CTR["Claim Topics Registry"]
+  TIR --> IR["Identity Registry"]
+  CTR --> IR
+  IR --> IRS["Identity Registry Storage"]
+  IRS --> ID["ONCHAINID, klaim terverifikasi"]
+  ID --> COMP["Compliance"]
+  COMP --> TOK["Token ERC-3643, transfer hanya ke penerima terverifikasi"]
+  AG["Peran agent"] -->|"freeze, forced transfer, recovery, perlu konfirmasi teks EIP"| TOK
+  TOK --> ACC["Akuntabilitas hukum menempel pada pemegang peran"]

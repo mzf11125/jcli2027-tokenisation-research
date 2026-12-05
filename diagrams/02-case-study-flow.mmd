@@ -1,0 +1,16 @@
+flowchart TD
+  V1["1 Verify wallet, klaim ERC-3643"] --> V2
+  V2["2 Subscribe stablecoin ke escrow kampanye"] --> V3
+  V3["3 Invest di sukuk lewat wallet Safe"] --> V4
+  V4["4 Terbitkan unit token"] --> V5
+  V5["5 Holdings ledger mencatat holding dan valuasi"] --> V6
+  V6["6 NAV mencerminkan profit"] --> V7
+  V7["7 Redeem pada NAV dalam jendela"]
+
+  Q1["Siapa penerbit klaim identitas?"] -.-> V1
+  Q2["Kapan stablecoin berubah fungsi menjadi alat pembayaran?"] -.-> V2
+  Q3["Apa bentuk hukum kampanye?"] -.-> V3
+  Q4["Apakah token melanggar sifat nontradable aset dasar?"] -.-> V4
+  Q5["Siapa atestor dan standar audit data?"] -.-> V5
+  Q6["Metodologi valuasi dan auditor independen?"] -.-> V6
+  Q7["Sumber likuiditas bila redeem melebihi kas?"] -.-> V7
