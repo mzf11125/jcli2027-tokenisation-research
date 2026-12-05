@@ -1,0 +1,57 @@
+# Daftar sumber
+
+Edisi publik. Entri yang merujuk ke situs proyek komersial sengaja diredaksi. Entri lain adalah sumber publik dan dipertahankan. Semua tautan diakses pada atau sebelum 1 Desember 2026. Sumber media dan ringkasan pihak ketiga ditandai dalam judul. Naskah akhir sebaiknya mengutip dokumen resmi OJK, BI, BIS, IOSCO, dan MAS.
+
+- [1] ConfBay, JCLI2027, 5th International JCLI Conference and Call for Papers 2027. https://submit.confbay.com/conf/jcli2027
+- [2] Situs demo Platform Demo, beranda, dibaca 1 Des 2026. [URL disembunyikan dalam edisi publik]
+- [3] Situs demo Platform Demo, Instruments. [URL disembunyikan dalam edisi publik]
+- [4] Situs demo Platform Demo, Proof of Reserve. [URL disembunyikan dalam edisi publik]
+- [5] Situs demo Platform Demo, Glossary. [URL disembunyikan dalam edisi publik]
+- [6] EIP-3643: T-REX, Token for Regulated EXchanges. https://eips.ethereum.org/EIPS/eip-3643
+- [7] Tokeny, ERC3643 Whitepaper, T-REX v4, Maret 2023. https://tokeny.com/wp-content/uploads/2023/05/ERC3643-Whitepaper-T-REX-v4.pdf
+- [8] JDIH Kemenkeu, ringkasan UU 4/2026, perubahan UU P2SK. https://jdih.kemenkeu.go.id/dok/uu-4-tahun-2026/summary
+- [9] Ortax, UU 4/2026, kutipan perubahan Pasal 7 UU BI. https://datacenter.ortax.org/ortax/aturan/show/27134
+- [10] PP 49/2024 tentang peralihan tugas pengaturan dan pengawasan aset keuangan digital, JDIH Kemenkeu. https://jdih.kemenkeu.go.id/api/download/04e6bd9d-3a26-4599-93f6-88a35416c142/2024PP049.pdf
+- [11] OJK, Siaran Pers SP 112/2025, OJK dan Bappebti tuntaskan peralihan pengawasan AKD. https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/Addendum-BAST-IAKD.aspx
+- [12] OJK, FAQ POJK 27/2024. https://ojk.go.id/id/regulasi/Documents/Pages/POJK-27-2024-AKD-AK/FAQ%20POJK%2027%202024%20Penyelenggaraan%20Perdagangan%20Aset%20Keuangan%20Digital%20Termasuk%20Aset%20Kripto.pdf
+- [13] OJK, Siaran Pers SP 210/2025, POJK 23/2025. https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/POJK-23-Tahun-2025-Perubahan-POJK-27-Tahun-2024-Penyelenggaraan-Perdagangan-Aset-Keuangan-Digital-Termasuk-Aset-Kripto.aspx
+- [14] OJK, Draf RPOJK Penawaran Aset Keuangan Digital, dokumen permintaan tanggapan, berkas .docx, isi belum terbaca penuh. https://www.ojk.go.id/id/regulasi/otoritas-jasa-keuangan/rancangan-regulasi/Documents/Draft%20Permintaan%20Tanggapan%20Tertulis_RPOJK%20Penawaran%20Aset%20Keuangan%20Digital.docx
+- [15] Bareksa, "Real World Asset (RWA): Tren Tokenisasi", 24 Agu 2026. https://www.bareksa.com/berita/kripto/2026-08-24/real-world-asset-rwa-tren-tokenisasi-penghubung-kripto-dengan-aset-nyata
+- [16] Tabloid Pulsa, seminar IFSoc dan Unika Atma Jaya, 23 Nov 2026. https://tabloidpulsa.id/ojk-siapkan-aturan-tokenisasi-aset-emas-properti-digital/
+- [17] Kontan, "Perluas Akses Investasi Masyarakat, OJK Dorong Tokenisasi RWA", 24 Nov 2026. https://investasi.kontan.co.id/news/perluas-akses-investasi-masyarakat-ojk-dorong-tokenisasi-rwa
+- [18] Kontan, "OJK Targetkan Aturan Tokenisasi Aset Nyata Terbit pada Kuartal III-2026", 8 Jun 2026. https://investasi.kontan.co.id/news/ojk-targetkan-aturan-tokenisasi-aset-nyata-terbit-pada-kuartal-iii-2026
+- [19] Kontan, "OJK Godok Aturan Tokenisasi RWA, Pelaku Industri Soroti Risiko Validasi Aset", 9 Jun 2026. https://keuangan.kontan.co.id/news/ojk-godok-aturan-tokenisasi-rwa-pelaku-industri-soroti-risiko-validasi-aset
+- [20] Bisnis.com, "OJK Kaji Regulasi Pemanfaatan Kripto", 23 Agu 2025. https://market.bisnis.com/read/20250823/94/1905007/ojk-kaji-regulasi-pemanfaatan-kripto-intip-bocorannya
+- [21] Kontan, "POJK soal RWA Digodok, Tokocrypto Sebut Tokenisasi Emas Paling Potensial", 9 Jun 2026. https://investasi.kontan.co.id/news/pojk-soal-rwa-digodok-tokocrypto-sebut-tokenisasi-emas-paling-potensial
+- [22] MLex, OJK cites gold, bond, property tokenization projects in regulatory sandbox, 14 Okt 2026. https://www.mlex.com/mlex/articles/2537616
+- [23] MLex, OJK expands tokenization initiative for SME financing, 29 Jul 2026. https://www.mlex.com/mlex/articles/2506985
+- [24] OJK, Siaran Pers SP 171/2026, dua POJK tentang BMKS, 18 Sep 2026. https://www.ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Documents/Pages/OJK-Terbitkan-Dua-POJK-Mengenai-Bursa-Mineral-dan-Komoditas-Strategis/SP%20171%20-%20OJK%20Terbitkan%20Dua%20Pojk%20Mengenai%20Bursa%20Mineral%20Dan%20Komoditas%20Strategis.pdf
+- [25] Katadata, "Jelang 2027 OJK Siapkan Aturan Baru Bursa Mineral dan Komoditas", 5 Okt 2026. https://katadata.co.id/finansial/bursa/6ac371f4c0024/jelang-2027-ojk-siapkan-aturan-baru-bursa-mineral-dan-komoditas-intip-skemanya
+- [26] OJK, abstrak POJK 16/2026 tentang Penyelenggaraan BMKS. https://ojk.go.id/id/regulasi/Documents/Pages/POJK-Nomor-16-Tahun-2026-tentang-Penyelenggaraan-Bursa-Mineral-dan-Komoditas-Strategis/Abstrak%20POJK%2016%20Tahun%202026%20Penyelenggaraan%20Bursa%20Mineral%20dan%20Komoditas%20Strategis.pdf
+- [27] Bisnis.com, "Bursa Mineral Siap Jalan, OJK: Komoditasnya Terserah Pak Presiden", 29 Agu 2026. https://market.bisnis.com/read/20260829/94/1999636/bursa-mineral-siap-jalan-ojk-komoditasnya-terserah-pak-presiden
+- [28] OJK, POJK 17/2025 tentang Penawaran Efek melalui Layanan Urun Dana Berbasis Teknologi Informasi. https://ojk.go.id/id/regulasi/Pages/POJK-17-Tahun-2025-Penawaran-Efek-Melalui-Layanan-Urun-Dana-Berbasis-Teknologi-Informasi.aspx
+- [29] Allen and Gledhill, Securities crowdfunding in Indonesia: obligations for issuers, platform operators and investors. https://www.allenandgledhill.com/publication/articles/31216/securities-crowdfunding-in-obligations-for-issuers-platform-operators-and-investors
+- [30] Bank Indonesia, Digital Rupiah, Project Garuda. https://www.bi.go.id/en/rupiah/digital-rupiah
+- [31] Bank Indonesia, siaran pers 13 Des 2024, PoC Garuda. https://www.bi.go.id/en/publikasi/ruang-media/news-release/Pages/sp_2627024.aspx
+- [32] Fintech News Indonesia, "Bank Indonesia to Launch Digital Rupiah Backed by Government Securities", 2025. https://fintechnews.id/108906/digitalassets/bank-indonesia-digital-rupiah/
+- [33] Wartaone, "OJK Siapkan Era Baru Kripto: SID Investor, Stablecoin hingga Tokenisasi Aset", Sep 2026. https://wartaone.id/ekonomi-bisnis/ojk-siapkan-era-baru-kripto-sid-investor-stablecoin-hingga-tokenisasi-aset
+- [34] Media Indonesia, "Pembayaran Digital Lintas Negara Jadi Sorotan Certenz Cash Flow Connect 2026". https://mediaindonesia.com/ekonomi/961611/pembayaran-digital-lintas-negara-jadi-sorotan-certenz-cash-flow-connect-2026
+- [35] RCTI+, "Maksimalkan Inklusivitas Keuangan, OJK Siapkan Regulasi Aset Riil Tertokenisasi", Sep 2026. https://www.rctiplus.com/news/detail/ekonomi/5490379/maksimalkan-inklusivitas-keuangan--ojk-siapkan-regulasi-aset-riil-tertokenisasi
+- [36] Fortune IDN, DSN-MUI soal tokenisasi RWA dan instrumen syariah, Ijtima Sanawi XXII, 21 Okt 2026. https://www.fortuneidn.com/sharia/kripto-syariah-berpeluang-tumbuh-regulasi-masih-jadi-tantangan-00-4vfn9-nqxvg2
+- [37] NU Online, "DSN-MUI Targetkan Penerbitan Fatwa Bitcoin Syariah November 2026", 14 Okt 2026. https://nu.or.id/nasional/dsn-mui-targetkan-penerbitan-fatwa-bitcoin-syariah-november-2026-baq3H
+- [38] Katadata, "OJK: Status Syariah Aset Kripto Masih Dibahas dengan DSN-MUI", 12 Feb 2026. https://katadata.co.id/amp/finansial/keuangan/698d7d7c2abf7/ojk-status-syariah-aset-kripto-masih-dibahas-dengan-dsn-mui/
+- [39] BIS, Annual Economic Report 2025, Bab III, The next-generation monetary and financial system. https://www.bis.org/publ/arpdf/ar2025e3.htm
+- [40] BIS, Annual Economic Report 2026, Bab III, Anchoring trust in money: innovation beyond stablecoins. https://www.bis.org/publ/arpdf/ar2026e3.htm
+- [41] BIS Innovation Hub, Project Agorá. https://www.bis.org/project/agora
+- [42] IOSCO, Final Report: Tokenization of Financial Assets, Nov 2025. https://www.iosco.org/library/pubdocs/pdf/IOSCOPD809.pdf
+- [43] Regulation Tomorrow, ringkasan IOSCO 2026 Monitoring Report on Tokenisation, Nov 2026. https://www.regulationtomorrow.com/2026/11/iosco-final-report-on-the-tokenisation-of-financial-assets-2026/
+- [44] BIS FSI, Financial stability implications of tokenisation, Executive Summary, 28 Agu 2025. https://www.bis.org/publications/fsi-summary-financial-stability-implications-tokenisation-executive-summary
+- [45] MAS, Guide on the Tokenisation of Bank Deposits, 18 Nov 2026. https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/ppd/guide-on-the-tokenisation-of-bank-deposits/guide-on-the-tokenisation-of-bank-deposits_18-nov-2026vf.pdf
+- [46] MAS, keynote Singapore FinTech Festival 2026, 19 Nov 2026. https://www.mas.gov.sg/news/speeches/2026/keynote-address-by-md-at-the-singapore-fintech-festival-2026
+- [47] Chambers, Singapore: Banking and Finance regulatory overview, konsultasi stablecoin PSA, 1 Sep 2026. https://chambers.com/content/item/7513
+- [48] OJK, SP 207/2025, OECD Asia Roundtable on Digital Finance, Bali, 2 Des 2025. https://ojk.go.id/id/berita-dan-kegiatan/siaran-pers/Pages/OJK-Dorong-Transformasi-Keuangan-Digital-yang-Aman-Adaptif-dan-Inklusif.aspx
+- [49] OJK, Promotes Development of Eastern Region MSME Potentials Through Financial Digitization, Jul 2026. https://ojk.go.id/en/berita-dan-kegiatan/siaran-pers/Pages/OJK-Promotes-Development-of-Eastern-Region-MSME-Potentials-Through-Financial-Digitization.aspx
+- [50] Finance Magnates, "IOSCO Highlights Spill-Over Risks as Tokenized Assets Reach Mainstream Finance", 11 Nov 2025. https://www.financemagnates.com/cryptocurrency/iosco-highlights-spill-over-risks-as-tokenized-assets-reach-mainstream-finance/
+- [51] BCA Sekuritas, "Bappebti fokus pada pengembangan PBK berbasis komoditas unggulan", 12 Sep 2025. https://bcasekuritas.co.id/en/latest-news/news/bappebti-fokus-pada-pengembangan-pbk-berbasis-komoditas-unggulan
+- [52] Kontan, "OJK Kembangkan Kerangka Tokenisasi Setelah Beberapa Model Bisnis Lulus dari Sandbox", 3 Des 2025. https://investasi.kontan.co.id/news/ojk-kembangkan-kerangka-tokenisasi-setelah-beberapa-model-bisnis-lulus-dari-sandbox
+- [53] Inet99, "Benarkah Stablecoin Resmi Jadi Alat Pembayaran di Indonesia?", Jun 2026, sumber sekunder, penjelasan Pasal 213 UU 4/2026. https://www.inet99.id/2026/06/benarkah-stablecoin-resmi-jadi-alat.html
